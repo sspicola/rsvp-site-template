@@ -1,0 +1,12 @@
+{
+  "name": "rsvp-template-api",
+  "version": "1.0.0",
+  "description": "Azure Functions API for Event RSVP Template",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests specified\""
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.2.2"
+  }
+}

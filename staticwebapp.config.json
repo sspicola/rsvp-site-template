@@ -1,0 +1,39 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": ["/admin.html"]
+  },
+  "routes": [
+    {
+      "route": "/admin.html",
+      "allowedRoles": ["authenticated"]
+    },
+    {
+      "route": "/api/getRsvps",
+      "allowedRoles": ["authenticated"]
+    },
+    {
+      "route": "/api/updateRsvp",
+      "allowedRoles": ["authenticated"]
+    },
+    {
+      "route": "/api/deleteRsvp",
+      "allowedRoles": ["authenticated"]
+    }
+  ],
+  "responseOverrides": {
+    "401": {
+      "redirect": "/.auth/login/aad",
+      "statusCode": 302
+    }
+  },
+  "mimeTypes": {
+    ".json": "application/json",
+    ".js": "text/javascript",
+    ".css": "text/css",
+    ".html": "text/html"
+  },
+  "platform": {
+    "apiRuntime": "node:18"
+  }
+}

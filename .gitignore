@@ -1,0 +1,39 @@
+# Azure Functions
+api/node_modules
+api/.python_packages
+api/__bycache__
+api/__azurite_db*__.json
+api/.python_version
+api/local.settings.json
+api/test
+
+# Data storage
+api/data/
+
+# Azure Functions artifacts
+bin
+obj
+appsettings.json
+local.settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+.claude
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#2c3e50">
+    <!-- TODO: Update this title with your event name -->
+    <title>Your Event Name - RSVP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <!-- TODO: Customize the event name, subtitle, and invitation message -->
+    <section class="hero-section fade-in">
+        <div class="hero-card">
+            <h1 class="hero-title">Your Event Name</h1>
+            <div class="hero-divider"></div>
+            <h2 class="hero-subtitle">Event Subtitle</h2>
+            <p class="hero-message">Join us for a memorable celebration! We're excited to have you join us for this special occasion. Your presence would mean the world to us as we gather together to create wonderful memories.</p>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- Event Details Section -->
+    <!-- TODO: Update date, time, and location details -->
+    <section class="details-section fade-in">
+        <div class="details-grid">
+            <div class="detail-card">
+                <div class="detail-label">Date</div>
+                <div class="detail-value">Month Day, Year</div>
+                <div class="detail-subtext">Time - Time</div>
+            </div>
+
+            <div class="detail-card">
+                <div class="detail-label">Location</div>
+                <div class="detail-value">Venue Name</div>
+                <div class="detail-subtext">Address, City, State ZIP</div>
+            </div>
+        </div>
+
+        <!-- TODO: Customize these amenities or remove this section -->
+        <div class="amenities-section">
+            <div class="amenity-item">
+                <span class="amenity-icon">🍽️</span>
+                <span class="amenity-text">Dinner Provided</span>
+            </div>
+            <div class="amenity-divider"></div>
+            <div class="amenity-item">
+                <span class="amenity-icon">🍾</span>
+                <span class="amenity-text">Drinks</span>
+            </div>
+            <div class="amenity-divider"></div>
+            <div class="amenity-item">
+                <span class="amenity-icon">🎵</span>
+                <span class="amenity-text">Entertainment</span>
+            </div>
+        </div>
+
+        <!-- TODO: Update wishlist link or remove this section entirely -->
+        <!-- <div class="wishlist-link">
+            <a href="YOUR_LINK_HERE" target="_blank" rel="noopener noreferrer">
+                View our wishlist or registry
+            </a>
+        </div> -->
+    </section>
+
+    <!-- ========================================= -->
+    <!-- OPTIONAL EVENT SECTIONS -->
+    <!-- Uncomment any of the sections below to add them to your event page -->
+    <!-- Customize the content to match your needs -->
+    <!-- ========================================= -->
+
+    <!-- Accommodations Section -->
+    <!-- <section class="details-section fade-in">
+        <div class="section-title" style="text-align: center; margin-bottom: 32px;">
+            <h3>Accommodations</h3>
+        </div>
+        <div class="rsvp-card">
+            <h4 style="margin-bottom: 16px; color: var(--color-primary);">Nearby Hotels</h4>
+            <p style="margin-bottom: 12px;"><strong>Hotel Name 1</strong></p>
+            <p style="margin-bottom: 8px; color: var(--color-text-secondary);">123 Main Street, City, ST 12345</p>
+            <p style="margin-bottom: 24px; color: var(--color-text-secondary);">Phone: (555) 123-4567 | Mention "[Your Event]" for group rate</p>
+
+            <p style="margin-bottom: 12px;"><strong>Hotel Name 2</strong></p>
+            <p style="margin-bottom: 8px; color: var(--color-text-secondary);">456 Oak Avenue, City, ST 12345</p>
+            <p style="margin-bottom: 8px; color: var(--color-text-secondary);">Phone: (555) 987-6543 | Mention "[Your Event]" for group rate</p>
+        </div>
+    </section> -->
+
+    <!-- Event Schedule/Timeline Section -->
+    <!-- <section class="details-section fade-in">
+        <div class="section-title" style="text-align: center; margin-bottom: 32px;">
+            <h3>Event Schedule</h3>
+        </div>
+        <div class="rsvp-card">
+            <div style="border-left: 3px solid var(--color-primary); padding-left: 20px; margin-bottom: 20px;">
+                <p style="margin-bottom: 4px; color: var(--color-text-light); font-weight: 600;">4:00 PM</p>
+                <p style="margin-bottom: 0; color: var(--color-text-primary);"><strong>Ceremony</strong></p>
+                <p style="color: var(--color-text-secondary);">Brief description of this part of the event</p>
+            </div>
+
+            <div style="border-left: 3px solid var(--color-primary); padding-left: 20px; margin-bottom: 20px;">
+                <p style="margin-bottom: 4px; color: var(--color-text-light); font-weight: 600;">5:00 PM</p>
+                <p style="margin-bottom: 0; color: var(--color-text-primary);"><strong>Cocktail Hour</strong></p>
+                <p style="color: var(--color-text-secondary);">Brief description of this part of the event</p>
+            </div>
+
+            <div style="border-left: 3px solid var(--color-primary); padding-left: 20px; margin-bottom: 20px;">
+                <p style="margin-bottom: 4px; color: var(--color-text-light); font-weight: 600;">6:00 PM</p>
+                <p style="margin-bottom: 0; color: var(--color-text-primary);"><strong>Reception & Dinner</strong></p>
+                <p style="color: var(--color-text-secondary);">Brief description of this part of the event</p>
+            </div>
+
+            <div style="border-left: 3px solid var(--color-primary); padding-left: 20px;">
+                <p style="margin-bottom: 4px; color: var(--color-text-light); font-weight: 600;">8:00 PM</p>
+                <p style="margin-bottom: 0; color: var(--color-text-primary);"><strong>Dancing & Celebration</strong></p>
+                <p style="color: var(--color-text-secondary);">Brief description of this part of the event</p>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Dress Code Section -->
+    <!-- <section class="divider-section fade-in">
+        <div class="quote-card">
+            <h3 style="margin-bottom: 16px; color: var(--color-primary); text-align: center;">Dress Code</h3>
+            <p style="text-align: center; color: var(--color-text-secondary); line-height: 1.6;">
+                [Formal / Semi-Formal / Cocktail Attire / Casual / Beach Casual / etc.]<br>
+                Add any additional guidance here about what guests should wear.
+            </p>
+        </div>
+    </section> -->
+
+    <!-- Parking & Transportation Section -->
+    <!-- <section class="details-section fade-in">
+        <div class="section-title" style="text-align: center; margin-bottom: 32px;">
+            <h3>Parking & Transportation</h3>
+        </div>
+        <div class="rsvp-card">
+            <h4 style="margin-bottom: 16px; color: var(--color-primary);">Parking</h4>
+            <p style="margin-bottom: 24px; color: var(--color-text-secondary); line-height: 1.6;">
+                Free parking is available in [location]. Valet parking is also available for $[amount].
+                Please note that [any parking restrictions or important information].
+            </p>
+
+            <h4 style="margin-bottom: 16px; color: var(--color-primary);">Transportation</h4>
+            <p style="margin-bottom: 8px; color: var(--color-text-secondary); line-height: 1.6;">
+                Shuttle service will be provided from [Hotel Name] starting at [time].
+            </p>
+            <p style="color: var(--color-text-secondary); line-height: 1.6;">
+                Ride-sharing drop-off and pick-up: [specific location/instructions]
+            </p>
+        </div>
+    </section> -->
+
+    <!-- Registry Section (Alternative to wishlist link) -->
+    <!-- <section class="divider-section fade-in">
+        <div class="quote-card">
+            <h3 style="margin-bottom: 16px; color: var(--color-primary); text-align: center;">Registry</h3>
+            <p style="text-align: center; color: var(--color-text-secondary); margin-bottom: 24px; line-height: 1.6;">
+                Your presence is the best gift we could ask for! If you'd like to honor us with a gift,
+                we are registered at the following locations:
+            </p>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <a href="YOUR_LINK_HERE" target="_blank" rel="noopener noreferrer" style="padding: 12px 24px; background-color: var(--color-primary); color: white; text-decoration: none; border-radius: var(--border-radius); font-weight: 600;">Store 1</a>
+                <a href="YOUR_LINK_HERE" target="_blank" rel="noopener noreferrer" style="padding: 12px 24px; background-color: var(--color-primary); color: white; text-decoration: none; border-radius: var(--border-radius); font-weight: 600;">Store 2</a>
+                <a href="YOUR_LINK_HERE" target="_blank" rel="noopener noreferrer" style="padding: 12px 24px; background-color: var(--color-primary); color: white; text-decoration: none; border-radius: var(--border-radius); font-weight: 600;">Honeymoon Fund</a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- FAQ Section -->
+    <!-- <section class="details-section fade-in">
+        <div class="section-title" style="text-align: center; margin-bottom: 32px;">
+            <h3>Frequently Asked Questions</h3>
+        </div>
+        <div class="rsvp-card">
+            <h4 style="margin-bottom: 12px; color: var(--color-primary);">Can I bring a plus-one?</h4>
+            <p style="margin-bottom: 24px; color: var(--color-text-secondary); line-height: 1.6;">
+                Your answer here.
+            </p>
+
+            <h4 style="margin-bottom: 12px; color: var(--color-primary);">Is the event kid-friendly?</h4>
+            <p style="margin-bottom: 24px; color: var(--color-text-secondary); line-height: 1.6;">
+                Your answer here.
+            </p>
+
+            <h4 style="margin-bottom: 12px; color: var(--color-primary);">What if I have dietary restrictions?</h4>
+            <p style="margin-bottom: 24px; color: var(--color-text-secondary); line-height: 1.6;">
+                Your answer here.
+            </p>
+
+            <h4 style="margin-bottom: 12px; color: var(--color-primary);">Will the event be indoors or outdoors?</h4>
+            <p style="margin-bottom: 0; color: var(--color-text-secondary); line-height: 1.6;">
+                Your answer here.
+            </p>
+        </div>
+    </section> -->
+
+    <!-- Divider Section (Optional Quote/Message) -->
+    <!-- TODO: Add a meaningful quote or remove this section -->
+    <section class="divider-section fade-in">
+        <div class="quote-card">
+            <div class="quote-container">
+                <div class="quote-mark">"</div>
+                <p class="quote-text">Add your favorite quote or message here</p>
+                <div class="gold-accent-bar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp-section fade-in">
+        <div class="rsvp-card">
+            <div class="section-title">
+                <h3>Reserve Your Spot</h3>
+                <!-- TODO: Update RSVP deadline date -->
+                <p class="rsvp-deadline">Please RSVP by [Date] so we can plan accordingly. We hope you can join us!</p>
+            </div>
+
+                <form id="rsvpForm" class="rsvp-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Will you be attending?</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="attending" value="yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="attending" value="no">
+                            <span>No</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="attending" value="maybe">
+                            <span>Maybe</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="guestCount">How many total guests in your party?</label>
+                    <input type="number" id="guestCount" name="guestCount" min="0" max="10" value="0">
+                </div>
+
+                <!-- OPTIONAL FORM FIELDS -->
+                <!-- Uncomment the sections below to add additional form fields -->
+                <!-- Remember to update api/rsvp/index.js to handle these new fields -->
+
+                <!-- Meal Preferences -->
+                <!-- <div class="form-group">
+                    <label for="mealPreference">Meal Preference</label>
+                    <select id="mealPreference" name="mealPreference">
+                        <option value="">Select an option</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="gluten-free">Gluten-Free</option>
+                        <option value="no-preference">No Preference</option>
+                    </select>
+                </div> -->
+
+                <!-- Dietary Restrictions -->
+                <!-- <div class="form-group">
+                    <label for="dietaryRestrictions">Dietary Restrictions or Allergies</label>
+                    <textarea id="dietaryRestrictions" name="dietaryRestrictions" placeholder="Please let us know of any dietary restrictions or allergies"></textarea>
+                </div> -->
+
+                <!-- Plus-One Name -->
+                <!-- <div class="form-group">
+                    <label for="plusOneName">Guest Name (if bringing a plus-one)</label>
+                    <input type="text" id="plusOneName" name="plusOneName" placeholder="Full name of your guest">
+                </div> -->
+
+                <!-- Song Requests -->
+                <!-- <div class="form-group">
+                    <label for="songRequest">Song Request</label>
+                    <input type="text" id="songRequest" name="songRequest" placeholder="Any song you'd like to hear?">
+                </div> -->
+
+                <!-- Additional Message/Notes -->
+                <!-- <div class="form-group">
+                    <label for="message">Message or Special Requests</label>
+                    <textarea id="message" name="message" placeholder="Any message for the hosts or special requests?"></textarea>
+                </div> -->
+
+                <button type="submit" class="submit-btn">Submit RSVP</button>
+            </form>
+
+                <div id="successMessage" class="success-message hidden">
+                <div class="gold-line"></div>
+                <p>Thank you for your RSVP!</p>
+                <p class="small">Looking forward to celebrating together.</p>
+                    <div class="gold-line"></div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="footer-accent"></div>
+        <!-- TODO: Customize or remove footer text -->
+        <p class="footer-text">© 2024 Your Name</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Scroll animation observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Scroll indicator animation
+        const scrollIndicator = document.querySelector('.scroll-indicator');
+        if (scrollIndicator) {
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 100) {
+                    scrollIndicator.style.opacity = '0';
+                } else {
+                    scrollIndicator.style.opacity = '1';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
